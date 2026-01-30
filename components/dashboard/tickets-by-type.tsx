@@ -63,7 +63,7 @@ export function TicketsByType({ data, title = "Chamados por Tipo" }: TicketsByTy
           <div>
             <h3 className="text-base font-semibold text-foreground">{title}</h3>
             <p className="text-[10px] text-muted-foreground uppercase tracking-wider">
-              Distribuicao por categoria
+              Distribuição por categoria
             </p>
           </div>
         </div>

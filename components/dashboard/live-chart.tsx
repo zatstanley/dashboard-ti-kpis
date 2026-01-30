@@ -102,7 +102,7 @@ export function LiveChart({ data, title, subtitle }: LiveChartProps) {
               strokeWidth={2}
               fillOpacity={1}
               fill="url(#chart-inventory)"
-              name="Inventario"
+              name="Inventário"
               dot={false}
               activeDot={{ r: 6, fill: "oklch(0.65 0.18 165)", stroke: "oklch(0.08 0 0)", strokeWidth: 2 }}
             />
@@ -129,7 +129,7 @@ export function LiveChart({ data, title, subtitle }: LiveChartProps) {
         </div>
         <div className="flex items-center gap-2">
           <div className="h-3 w-3 rounded-full bg-success" />
-          <span className="text-xs text-muted-foreground">Inventario</span>
+          <span className="text-xs text-muted-foreground">Inventário</span>
         </div>
         <div className="flex items-center gap-2">
           <div className="h-3 w-3 rounded-full bg-warning" />

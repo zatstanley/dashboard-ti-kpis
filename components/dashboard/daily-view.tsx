@@ -82,7 +82,7 @@ export function DailyView({ data }: DailyViewProps) {
               <RadialGauge
                 value={data.todayInventory}
                 max={data.inventoryTarget}
-                label="Inventario"
+                label="Inventário"
                 sublabel={`de ${data.inventoryTarget}`}
                 variant="success"
                 size="lg"
@@ -145,7 +145,7 @@ export function DailyView({ data }: DailyViewProps) {
               size="sm"
             />
             <StatCard
-              title="Inventario"
+              title="Inventário"
               value={data.todayInventory}
               icon={<HardDrive className="h-5 w-5 text-success" />}
               variant="success"

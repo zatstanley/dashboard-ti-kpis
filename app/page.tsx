@@ -9,16 +9,16 @@ import { cn } from "@/lib/utils"
 
 // Titulos de chamados para demonstracao
 const TICKET_TITLES = [
-  "Problema de conectividade de rede no Predio A",
-  "Impressora nao responde - Andar 3",
-  "Latencia detectada no servidor de email",
-  "Conexao VPN falhando para usuarios remotos",
+  "Problema de conectividade de rede no Prédio A",
+  "Impressora não responde - Andar 3",
+  "Latência detectada no servidor de email",
+  "Conexão VPN falhando para usuários remotos",
   "Limite de aviso do storage atingido",
   "Backup falhou no Servidor-DB-01",
-  "Usuario nao consegue acessar pasta compartilhada",
-  "Aplicativo travando na estacao WS-142",
-  "Patch de seguranca precisa ser aplicado",
-  "Monitor piscando na estacao WS-087",
+  "Usuário não consegue acessar pasta compartilhada",
+  "Aplicativo travando na estação WS-142",
+  "Patch de segurança precisa ser aplicado",
+  "Monitor piscando na estação WS-087",
 ]
 
 const PRIORITIES: Array<"low" | "medium" | "high" | "critical"> = [
@@ -62,7 +62,7 @@ const TICKET_TYPES: Array<{
   { type: "Rede", icon: "network" },
   { type: "Impressora", icon: "printer" },
   { type: "Hardware", icon: "hardware" },
-  { type: "Seguranca", icon: "security" },
+  { type: "Segurança", icon: "security" },
   { type: "Software", icon: "software" },
   { type: "Email", icon: "email" },
   { type: "Servidor", icon: "server" },

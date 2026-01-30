@@ -115,7 +115,7 @@ export function MonthlyView({ data }: MonthlyViewProps) {
         <div className="col-span-3 flex flex-col gap-5">
           <div className="glass-card rounded-xl p-6">
             <h3 className="text-sm font-semibold text-muted-foreground uppercase tracking-[0.15em] mb-6">
-              Metricas Chave
+              Métricas Chave
             </h3>
             <div className="flex flex-col items-center gap-6">
               <RadialGauge
@@ -169,7 +169,7 @@ export function MonthlyView({ data }: MonthlyViewProps) {
               size="md"
             />
             <StatCard
-              title="Inventario Processado"
+              title="Inventário Processado"
               value={data.totalInventory.toLocaleString("pt-BR")}
               trend="up"
               trendValue="+8%"
@@ -276,7 +276,7 @@ export function MonthlyView({ data }: MonthlyViewProps) {
               </div>
               <div>
                 <h3 className="text-lg font-semibold text-foreground">Desempenho</h3>
-                <p className="text-xs text-muted-foreground">Destaques do mes</p>
+                <p className="text-xs text-muted-foreground">Destaques do mês</p>
               </div>
             </div>
             <div className="space-y-4">
